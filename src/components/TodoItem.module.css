@@ -1,0 +1,40 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 2px solid #cbd5f5;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.done {
+  background: #ede9fe;
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checked {
+  background: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.text {
+  flex: 1;
+  font-size: 14px;
+}
+
+.line {
+  text-decoration: line-through;
+  color: #94a3b8;
+}

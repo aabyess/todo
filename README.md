@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Todo List
 
-## Getting Started
+할 일을 효율적으로 관리할 수 있는 To Do 서비스입니다.  
+할 일 추가, 완료 처리, 상세 수정 및 삭제 기능을 제공합니다.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 프로젝트 설명
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+이 프로젝트는 Next.js와 TypeScript를 사용하여 구현한 Todo List 웹 애플리케이션입니다.  
+진행 중인 할 일과 완료된 할 일을 구분하여 확인할 수 있으며,  
+각 할 일에 대해 메모와 이미지를 추가할 수 있습니다.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 사용 방법
 
-## Learn More
+### 1. 할 일 목록 확인
+- 메인 페이지(`/`)에서 진행 중인 할 일과 완료된 할 일을 구분하여 확인할 수 있습니다.
+- 상단 로고를 클릭하면 목록 페이지로 이동합니다.
 
-To learn more about Next.js, take a look at the following resources:
+### 2. 할 일 추가
+- 상단 입력창에 할 일을 입력한 후 `추가하기` 버튼을 클릭하거나 Enter 키를 누르면 새로운 할 일이 생성됩니다.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 3. 할 일 완료 처리
+- 진행 중인 할 일의 체크박스를 클릭하면 완료 상태로 변경됩니다.
+- 완료된 할 일의 체크박스를 다시 클릭하면 진행 중 상태로 돌아옵니다.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 4. 할 일 상세 수정
+- 할 일 항목을 클릭하면 상세 페이지(`/items/{itemId}`)로 이동합니다.
+- 할 일 이름을 수정할 수 있습니다.
+- 진행/완료 상태를 변경할 수 있습니다.
+- 메모를 추가할 수 있습니다.
+- 이미지(최대 1개)를 첨부할 수 있습니다.
+  - 이미지 파일 이름은 영어로만 이루어져야 합니다.
+  - 파일 크기는 5MB 이하여야 합니다.
+- `수정 완료` 버튼을 클릭하면 수정 사항이 저장되고 목록 페이지로 이동합니다.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 5. 할 일 삭제
+- 상세 페이지에서 `삭제하기` 버튼을 클릭하면 할 일이 삭제되고 목록 페이지로 이동합니다.

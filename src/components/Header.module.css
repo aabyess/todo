@@ -1,0 +1,30 @@
+.header {
+  width: 100%;
+  background: white;
+  border-bottom: 1.5px solid #e2e8f0;
+}
+
+/*  여백 담당 */
+.wrapper {
+  width: 100%;
+}
+
+/* 실제 헤더 내용 */
+.inner {
+  height: 56px;
+  display: flex;
+  align-items: center;
+}
+
+.logoButton {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.logoButton:focus {
+  outline: none;
+}
